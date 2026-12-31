@@ -32,3 +32,11 @@
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=fff" alt="Node.js" />
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=fff" alt="Playwright" />
 </p>
+
+---
+
+### 🎯 Current Focus
+
+- 🎧 **Real-time Local AI Dubbing**: Optimizing low-latency Vietnamese & multilingual ONNX speech synthesis (`PolySub-voice`) synced smoothly with video playback.
+- 🌐 **Natural Context-Aware Subtitle Translation**: Improving AI translation quality with style presets (`natural`, `dubbing`, `study`) and sliding dialogue context.
+- ⚡ **Browser Extension Performance**: Zero-jank 120–144 Hz subtitle overlays, Manifest V3 architecture, and full Playwright E2E coverage.
